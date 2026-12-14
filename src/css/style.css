@@ -17,7 +17,7 @@ body {
 .arriere-plan {
   position: fixed;
   inset: 0;
-  background-image: url("/assets/img/chambre.jpg");
+  background-image: url("./assets/img/chambre.jpg");
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
