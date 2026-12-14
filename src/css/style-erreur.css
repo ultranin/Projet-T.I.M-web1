@@ -17,7 +17,7 @@ body {
 .fond-erreur {
   position: fixed;
   inset: 0;
-  background-image: url("/assets/img/francais-erreur.jpg");
+  background-image: url("./assets/img/francais-erreur.jpg");
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
