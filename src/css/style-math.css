@@ -17,7 +17,7 @@ body {
 .fond-mathematiques {
   position: fixed;
   inset: 0;
-  background-image: url("/assets/img/calcule.jpg");
+  background-image: url("./assets/img/calcule.jpg");
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
