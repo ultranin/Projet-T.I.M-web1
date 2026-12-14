@@ -1,0 +1,155 @@
+.cache {
+  position: absolute;
+  opacity: 0;
+  pointer-events: none;
+}
+
+.fond-histoire {
+  position: fixed;
+  inset: 0;
+  background-image: url("/assets/img/objet.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  z-index: -1;
+}
+
+.zone-objet {
+  position: absolute;
+  width: 9%;
+  height: 12%;
+  cursor: pointer;
+  border: 2px solid transparent;
+  border-radius: 8px;
+  transition: 0.3s;
+}
+
+.zone-objet:hover {
+  border-color: #c5b5ff;
+  background-color: rgba(165, 140, 255, 0.2);
+}
+
+.objet1 {
+  top: 25%;
+  left: 5%;
+}
+
+.objet2 {
+  top: 35%;
+  left: 40%;
+}
+
+.objet3 {
+  top: 18%;
+  left: 70%;
+}
+
+.objet4 {
+  top: 55%;
+  left: 25%;
+}
+
+.objet5 {
+  top: 55%;
+  left: 65%;
+}
+
+#objet1:checked + .fond-histoire ~ .objet1,
+#objet2:checked ~ .objet2,
+#objet3:checked ~ .objet3,
+#objet4:checked ~ .objet4,
+#objet5:checked ~ .objet5 {
+  border-color: #a7ffb0;
+  background-color: rgba(80, 255, 120, 0.3);
+}
+
+.terminal {
+  position: fixed;
+  bottom: 15px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: min(750px, 94%);
+  padding: 20px;
+  background-color: rgba(12, 16, 32, 0.96);
+  border: 2px solid #65558e;
+  border-radius: 14px;
+  text-align: center;
+  color: #e8e2d5;
+  box-shadow: 0 0 25px rgba(130, 100, 220, 0.3);
+}
+
+.terminal h1 {
+  color: #c5b5ff;
+  font-size: 25px;
+  margin: 5px;
+}
+
+.terminal p {
+  font-size: 15px;
+  line-height: 1.5;
+}
+
+.voyants {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin: 20px;
+}
+
+.voyant {
+  width: 35px;
+  height: 35px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  background-color: #29243d;
+  border: 2px solid #65558e;
+  color: #aaa;
+  font-weight: bold;
+}
+
+#objet1:checked ~ .terminal .v1,
+#objet2:checked ~ .terminal .v2,
+#objet3:checked ~ .terminal .v3,
+#objet4:checked ~ .terminal .v4,
+#objet5:checked ~ .terminal .v5 {
+  background-color: #267b42;
+  border-color: #a7ffb0;
+  color: white;
+  box-shadow: 0 0 12px #55ff80;
+}
+
+.passage-ouvert {
+  display: none;
+}
+
+#objet1:checked
+  ~ #objet2:checked
+  ~ #objet3:checked
+  ~ #objet4:checked
+  ~ #objet5:checked
+  ~ .terminal
+  .passage-ouvert {
+  display: block;
+}
+
+.succes {
+  color: #a7ffb0;
+  font-weight: bold;
+}
+
+.bouton {
+  display: inline-block;
+  padding: 12px 22px;
+  margin-top: 10px;
+  background-color: #29243d;
+  color: white;
+  text-decoration: none;
+  border: 1px solid #a99bd8;
+  border-radius: 6px;
+}
+
+.bouton:hover {
+  background-color: #514477;
+}

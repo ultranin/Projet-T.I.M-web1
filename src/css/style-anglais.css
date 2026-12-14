@@ -1,0 +1,152 @@
+.page-anglais {
+  background-color: #17130f;
+  color: #e8dfcf;
+  min-height: 100vh;
+  margin: 0;
+  padding: 30px 15px;
+  font-family: Georgia, serif;
+}
+
+.salle-anglais {
+  max-width: 900px;
+  width: 100%;
+  margin: auto;
+  padding: 35px;
+  background-color: #252018;
+  border: 1px solid #786342;
+  border-radius: 5px;
+  box-shadow: 0 0 35px rgba(0, 0, 0, 0.5);
+}
+
+.entete-anglais {
+  border-bottom: 1px solid #786342;
+  padding-bottom: 25px;
+}
+
+.numero-dossier {
+  color: #c5a66d;
+  font-size: 12px;
+  letter-spacing: 4px;
+  font-weight: bold;
+}
+
+.entete-anglais h1 {
+  color: #ead8b5;
+  font-size: 38px;
+  margin: 15px 0;
+}
+
+.entete-anglais > p:last-child {
+  color: #a99b83;
+}
+
+.histoire-anglais {
+  margin: 30px 0;
+  padding: 20px;
+  background-color: #30291f;
+  border-left: 4px solid #b89557;
+  line-height: 1.8;
+}
+
+.histoire-anglais h2,
+.traduction-anglais h2 {
+  color: #d9b979;
+}
+
+.lettre-anglais {
+  margin-top: 35px;
+  padding: 35px;
+  background-color: #d8c6a3;
+  color: #302619;
+  border: 8px double #94784d;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.35);
+  line-height: 1.9;
+}
+
+.entete-lettre {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  flex-wrap: wrap;
+  padding-bottom: 15px;
+  border-bottom: 1px solid #94784d;
+  color: #705b3c;
+  font-size: 11px;
+  letter-spacing: 2px;
+}
+
+.lettre-anglais h2 {
+  margin-top: 30px;
+}
+
+.signature-lettre {
+  margin-top: 35px;
+  text-align: right;
+  font-style: italic;
+}
+
+.traduction-anglais {
+  margin-top: 35px;
+  padding: 25px;
+  background-color: #30291f;
+  border: 1px solid #786342;
+  line-height: 1.8;
+}
+
+.traduction-anglais p {
+  border-bottom: 1px solid #514534;
+  padding-bottom: 8px;
+}
+
+.choix-anglais {
+  margin-top: 40px;
+  padding: 35px 20px;
+  background-color: #30291f;
+  border: 1px solid #94784d;
+  text-align: center;
+}
+
+.etiquette-anglais {
+  color: #d9b979;
+  letter-spacing: 4px;
+  font-size: 12px;
+}
+
+.choix-anglais h2 {
+  color: #ead8b5;
+  font-size: 26px;
+}
+
+.choix-anglais > p {
+  color: #c8baa1;
+  line-height: 1.7;
+}
+
+.grille-lettres {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 15px;
+  max-width: 450px;
+  margin: 30px auto;
+}
+
+.lettre-choix {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 90px;
+  background-color: #211b14;
+  color: #d9b979;
+  border: 1px solid #94784d;
+  border-radius: 5px;
+  text-decoration: none;
+  font-size: 32px;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.lettre-choix:hover {
+  background-color: #80643b;
+  color: white;
+  transform: scale(1.04);
+}

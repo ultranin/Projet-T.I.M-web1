@@ -1,0 +1,146 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #0d1117;
+  color: #e8e2d5;
+  min-height: 100vh;
+  margin: 0;
+  padding: 20px;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.fond-mathematiques {
+  position: fixed;
+  inset: 0;
+  background-image: url("/assets/img/calcule.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  filter: brightness(0.3);
+  z-index: -1;
+}
+
+.conteneur {
+  background-color: rgba(12, 16, 32, 0.94);
+  border: 2px solid #555078;
+  border-radius: 16px;
+  padding: 40px;
+  max-width: 750px;
+  width: 100%;
+  box-shadow: 0 0 30px rgba(130, 100, 220, 0.2);
+  text-align: center;
+}
+
+.sous-titre {
+  color: #a99bd8;
+  font-size: 14px;
+  letter-spacing: 5px;
+  font-weight: bold;
+  margin-bottom: 12px;
+}
+
+h1 {
+  color: #c5b5ff;
+  font-size: 36px;
+  margin: 0;
+}
+
+.separateur {
+  width: 100px;
+  height: 3px;
+  background-color: #8e79cf;
+  margin: 22px auto;
+  border-radius: 5px;
+}
+
+p {
+  line-height: 1.7;
+  font-size: 18px;
+  color: #d4d1df;
+}
+
+.question {
+  color: #c5b5ff;
+  font-weight: bold;
+  margin-top: 25px;
+}
+
+.calculs {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 15px;
+  margin: 30px 0;
+}
+
+.calcul {
+  background-color: #29243d;
+  border: 2px solid #8e79cf;
+  border-radius: 10px;
+  padding: 20px 12px;
+}
+
+.calcul span {
+  color: #a99bd8;
+  font-size: 12px;
+  letter-spacing: 2px;
+  font-weight: bold;
+}
+
+.calcul h2 {
+  color: #c5b5ff;
+  font-size: 21px;
+  margin: 15px 0 5px;
+}
+
+.calcul p {
+  font-size: 16px;
+  margin: 5px 0;
+}
+
+.consigne {
+  color: #c5b5ff;
+  font-weight: bold;
+  margin-top: 25px;
+}
+
+.reponses {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-top: 20px;
+}
+
+.bouton {
+  display: inline-block;
+  background-color: #29243d;
+  color: white;
+  border: 1px solid #8e79cf;
+  padding: 14px 20px;
+  margin-top: 10px;
+  text-decoration: none;
+  border-radius: 6px;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.bouton:hover {
+  background-color: #514477;
+  border-color: #c5b5ff;
+  box-shadow: 0 0 15px rgba(165, 140, 255, 0.3);
+}
+
+.reponses .bouton {
+  margin-top: 0;
+}
+
+.indice {
+  color: #a99bd8;
+  font-size: 15px;
+  margin-top: 30px;
+  font-style: italic;
+}

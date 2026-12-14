@@ -1,0 +1,231 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  padding: 12px;
+  background: #080b12;
+  color: #e8e2d5;
+  font-family: Arial, sans-serif;
+}
+
+.salle-sport {
+  width: 100%;
+  text-align: center;
+}
+
+.entete {
+  margin-bottom: 12px;
+}
+
+.entete p:first-child {
+  color: #f85149;
+  letter-spacing: 3px;
+  font-size: 12px;
+}
+
+.entete h1 {
+  color: #f85149;
+  font-size: clamp(24px, 4vw, 40px);
+  margin: 8px;
+}
+
+.parcours {
+  position: relative;
+  width: 100%;
+  height: 82vh;
+  min-height: 600px;
+  overflow: hidden;
+  border: 3px solid #39465c;
+  border-radius: 12px;
+
+  background:
+    linear-gradient(rgba(5, 10, 20, 0.65), rgba(5, 10, 20, 0.8)),
+    url("/assets/img/salle-sport.jpg") center / cover;
+}
+
+.depart {
+  position: absolute;
+  left: 1%;
+  bottom: 1%;
+  padding: 12px 16px;
+  background: #238636;
+  border: 2px solid #3fb950;
+  border-radius: 5px;
+  font-weight: bold;
+  z-index: 3;
+}
+
+.laser {
+  position: absolute;
+  background: #ff2020;
+  box-shadow:
+    0 0 8px #ff0000,
+    0 0 18px #ff0000,
+    0 0 30px rgba(255, 0, 0, 0.7);
+  border-radius: 5px;
+  z-index: 2;
+}
+
+.horizontal {
+  height: 8px;
+}
+
+.laser-1 {
+  top: 87%;
+  left: 18%;
+  width: 82%;
+}
+
+.laser-2 {
+  top: 73%;
+  left: 0;
+  width: 82%;
+}
+
+.laser-3 {
+  top: 59%;
+  left: 18%;
+  width: 82%;
+}
+
+.laser-4 {
+  top: 45%;
+  left: 0;
+  width: 82%;
+}
+
+.laser-5 {
+  top: 31%;
+  left: 18%;
+  width: 82%;
+}
+
+.laser-6 {
+  top: 17%;
+  left: 0;
+  width: 82%;
+}
+
+.vertical {
+  width: 8px;
+}
+
+.laser-7 {
+  top: 73%;
+  left: 12%;
+  height: 14%;
+}
+
+.laser-8 {
+  top: 59%;
+  left: 88%;
+  height: 14%;
+}
+
+.laser-9 {
+  top: 45%;
+  left: 12%;
+  height: 14%;
+}
+
+.laser-10 {
+  top: 31%;
+  left: 88%;
+  height: 14%;
+}
+
+.laser-11 {
+  top: 17%;
+  left: 12%;
+  height: 14%;
+}
+
+.laser-12 {
+  top: 3%;
+  left: 88%;
+  height: 14%;
+}
+
+.porte {
+  position: absolute;
+  top: 1%;
+  right: 1%;
+  padding: 15px 20px;
+  color: white;
+  background: #238636;
+  border: 2px solid #3fb950;
+  border-radius: 7px;
+  text-decoration: none;
+  font-weight: bold;
+  z-index: 3;
+  box-shadow: 0 0 15px #238636;
+}
+
+.porte:hover {
+  background: #3fb950;
+}
+
+.zone-erreur {
+  display: none;
+  position: absolute;
+  inset: 0;
+  z-index: 5;
+  background: rgba(100, 0, 0, 0.95);
+  justify-content: center;
+  align-items: center;
+}
+
+.message-erreur {
+  width: 90%;
+  max-width: 450px;
+  padding: 30px;
+  background: #161b22;
+  border: 2px solid #f85149;
+  border-radius: 12px;
+}
+
+.message-erreur h2 {
+  color: #f85149;
+}
+
+.message-erreur a {
+  display: inline-block;
+  margin-top: 20px;
+  padding: 13px 20px;
+  color: white;
+  background: #f85149;
+  border-radius: 5px;
+  text-decoration: none;
+}
+
+footer {
+  margin-top: 12px;
+  color: #8b949e;
+  font-size: 11px;
+  letter-spacing: 1px;
+}
+
+.zone-erreur {
+  pointer-events: none;
+}
+
+.message-erreur {
+  pointer-events: auto;
+}
+
+.parcours {
+  cursor: crosshair;
+}
+.cache {
+  display: none;
+}
+
+.parcours:has(.laser:hover) #échec {
+}
+
+.parcours:has(.laser:hover) .zone-erreur {
+  display: flex;
+}
