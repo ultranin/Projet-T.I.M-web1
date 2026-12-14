@@ -7,7 +7,7 @@
 .fond-histoire {
   position: fixed;
   inset: 0;
-  background-image: url("/assets/img/objet.jpg");
+  background-image: url("./assets/img/objet.jpg");
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
